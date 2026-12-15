@@ -40,7 +40,8 @@ A página não vende uma ferramenta de IA. Ela documenta um modelo de trabalho d
 - Roadzinho é a camada de inteligência operacional da iniciativa.
 - Segundo Cérebro é a base organizada de contexto e decisões.
 - Voz clara, sóbria, didática e sem hype de IA.
-- Preservar o universo visual editorial já existente: papel claro, verde profundo, tipografia serifada em títulos e sans-serif no corpo.
+- Aplicar a identidade visual oficial Road: preto/near black, magenta, roxo, logo canônico e Inter como tipografia web segura.
+- Usar os ativos atuais de `ID_Road`; não usar a pasta `Old`, `.ag [NÃO USAR]` ou monogramas improvisados.
 
 ## Evidence on Hand
 

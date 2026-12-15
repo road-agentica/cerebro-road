@@ -3,37 +3,36 @@
 ## Modo e tese
 
 - **Modo da superfície:** leitura e onboarding.
-- **Tese:** manual editorial com índice de jornada. A pessoa entende o projeto e escolhe uma ação concreta sem atravessar um relatório longo.
-- **Evitar:** landing page genérica de IA, excesso de cards iguais, gradientes roxos, ilustrações futuristas, métricas inventadas e jargão sem explicação.
+- **Tese:** manual Road com índice de jornada. A pessoa entende o projeto e escolhe uma ação concreta sem atravessar um relatório longo.
+- **Fonte visual oficial:** pasta `ID_Road`, `ROAD_GUIDE-DE-USO.pdf` (2024) e tokens canônicos da identidade interna.
+- **Evitar:** landing page genérica de IA, excesso de cards iguais, gradiente em todas as áreas, ilustrações futuristas, métricas inventadas e jargão sem explicação.
 
 ## Atmosfera
 
-Sóbria, editorial, clara e confiável. O site deve parecer um manual vivo de uma organização que está aprendendo a trabalhar com agentes, não uma campanha de tecnologia.
+Tecnológica, direta, clara e confiável. O site usa o dark Road como base, com magenta e roxo para hierarquia, sem virar campanha genérica de tecnologia.
 
 ## Cores
 
-### Tema claro
+### Paleta oficial Road
 
-| Papel | Valor | Uso |
+| Token | Valor | Uso |
 |---|---|---|
-| Paper | `#f2f5f3` | fundo principal |
-| Paper strong | `#e8eeeb` | áreas de contraste discreto |
-| Surface | `#ffffff` | superfícies de leitura |
-| Ink | `#142328` | texto principal |
-| Ink soft | `#3d4f54` | texto de apoio |
-| Muted | `#617277` | metadados, com contraste AA |
-| Accent | `#0d665b` | ação, orientação e estado ativo |
-| Accent strong | `#084f47` | hover e ênfase |
-| Accent faint | `#eaf4f1` | seleção e fundo contextual |
-| Line | `#d7e0dc` | divisórias |
+| Near black | `#1A1A1A` | base, superfícies e navegação |
+| Black | `#000000` | áreas de máximo contraste |
+| Magenta Road | `#E54988` | ação, orientação e destaque principal |
+| Purple neon | `#B250FF` | estado ativo, links e destaque secundário |
+| Deep purple | `#561281` | profundidade e áreas institucionais |
+| White | `#FFFFFF` | texto principal sobre fundo escuro |
+| Muted | `#B8AEBD` | texto de apoio com contraste AA |
 
-O tema escuro é derivado das mesmas funções no `index.html`.
+Gradientes são pontuais e sempre preservam predominância do preto.
 
 ## Tipografia
 
-- **Títulos:** Georgia, Iowan Old Style ou Times New Roman.
-- **Corpo:** stack nativa do sistema.
-- **Dados e pequenos rótulos:** stack monospace apenas quando representa índice, categoria ou medida.
+- **Títulos e labels:** Inter Semibold em caixa alta ou com peso alto como fallback autorizado para Stratos/Futuru.
+- **Corpo:** Inter oficial hospedada localmente.
+- **Dados e pequenos rótulos:** Inter com caixa alta, tracking curto e linguagem gráfica `[]`, `<>`, `//`.
+- Futuru não é publicado como webfont enquanto a licença de distribuição web não estiver confirmada.
 - Corpo principal com 16 px ou mais; descrições compactas de navegação e legendas podem usar 14–15 px com contraste AA.
 - Textos longos limitados a aproximadamente 65–75 caracteres por linha.
 - Títulos com `text-wrap: balance`.
@@ -59,6 +58,13 @@ O tema escuro é derivado das mesmas funções no `index.html`.
 - **Scope band:** estados dentro do escopo, confirmar e protegido.
 - **Glossary:** definition list pesquisável; mostra oito termos prioritários até a pessoa expandir ou buscar.
 - **Evolution list:** fases de maturidade, sem métricas inventadas.
+
+## Logo
+
+- Usar somente `assets/road-logo-white.png` e `assets/road-logo-color.png`, derivados da pasta oficial `ID_Road/Logos`.
+- Em fundo escuro, usar o logo branco.
+- Não recriar a marca em texto, monograma ou ícone improvisado.
+- Não usar ativos de `Old` nem de `.ag [NÃO USAR]`.
 
 ## Interação
 

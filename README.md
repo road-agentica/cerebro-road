@@ -23,6 +23,7 @@ https://vinicius-fioretti.github.io/cerebro-road/
 - `index.html`: site completo, sem framework ou build.
 - `PRODUCT.md`: verdade do produto e limites públicos.
 - `DESIGN.md`: sistema visual e regras de manutenção.
+- `assets/`: logos oficiais Road e arquivos Inter permitidos para uso no site.
 
 ## Executar localmente
 
@@ -36,4 +37,5 @@ Acesse `http://127.0.0.1:8765/`.
 
 - Não publicar conteúdo sensível ou operacional interno.
 - Preservar acessibilidade e responsividade.
+- Usar somente a identidade atual da pasta oficial `ID_Road`; não recriar o logo.
 - Validar desktop, mobile e link público depois de cada mudança.
