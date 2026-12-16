@@ -24,7 +24,7 @@ A página não vende uma ferramenta de IA. Ela documenta um modelo de trabalho d
 
 - Site público e estático em GitHub Pages.
 - Uso predominante em desktop de trabalho e celular.
-- Fonte conceitual: materiais Road Agêntica, playbook de uso autônomo, guia de governança e guia Roadzinho na prática.
+- Fonte conceitual: materiais Road Agêntica, playbook de uso autônomo, guia de governança e versão aprovada do guia Roadzinho na prática.
 - Conteúdo operacional sensível permanece em ambiente interno.
 
 ## Capabilities and Constraints
@@ -48,7 +48,7 @@ A página não vende uma ferramenta de IA. Ela documenta um modelo de trabalho d
 - `index.html`: site atual e sistema visual incumbente.
 - Google Slides `Playbook_Guia_de_Uso_Autonomo`.
 - Google Docs `Guia de governança: Roadzinho no Discord`.
-- Google Docs `Roadzinho na prática` em rascunho interno.
+- Google Docs `Roadzinho na prática`, versão interna aprovada em dezembro de 2026.
 - Não existem métricas públicas, depoimentos ou cases autorizados; não inventar.
 
 ## Product Principles

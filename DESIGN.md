@@ -44,8 +44,8 @@ Gradientes são pontuais e sempre preservam predominância do preto.
 3. Definição curta da Road Agêntica.
 4. Universo e diagrama do sistema.
 5. Metodologia em sequência.
-6. Guia prático por situação.
-7. Escopo e autonomia.
+6. Guia prático por situação, com mensagens literais e ações seguras.
+7. Nota curta de escopo e modelos copiáveis.
 8. Dicionário pesquisável.
 9. Evolução e encerramento.
 
@@ -54,8 +54,10 @@ Gradientes são pontuais e sempre preservam predominância do preto.
 - **Journey board:** quatro entradas por intenção.
 - **System map:** relação entre pessoas, fontes, Roadzinho, Segundo Cérebro e responsabilidade humana.
 - **Method track:** sequência numerada; números só existem porque a ordem importa.
-- **Scenario:** disclosure nativo com situação, exemplo copiável e validação.
-- **Scope band:** estados dentro do escopo, confirmar e protegido.
+- **Scenario:** disclosure nativo com situação, exemplo copiável, validação e, em falhas, mensagem literal da superfície.
+- **Error card:** mensagem literal do Discord acompanhada somente da ação segura que a pessoa pode executar.
+- **Scope note:** lembrete curto de que autonomia depende de pessoa, canal, perfil, ferramenta, recurso, ação, volume e destino; não usar semáforo duplicado.
+- **Model kit:** modelos copiáveis de pedido geral, automação, diagnóstico, escopo e falha de rotina.
 - **Glossary:** definition list pesquisável; mostra oito termos prioritários até a pessoa expandir ou buscar.
 - **Evolution list:** fases de maturidade, sem métricas inventadas.
 
