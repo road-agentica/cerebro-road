@@ -16,7 +16,7 @@ O site não substitui políticas internas de autorização, acesso ou governanç
 
 ## URL pública
 
-https://vinicius-fioretti.github.io/cerebro-road/
+https://road-agentica.github.io/cerebro-road/
 
 ## Estrutura
 
